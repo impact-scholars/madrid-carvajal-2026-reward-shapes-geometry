@@ -1,7 +1,4 @@
 version: 1
-extends:
-- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.2.0/nexus.yml
-- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.2.0/isp-micropublication-2025.yml
 
 project:
   authors:
@@ -107,6 +104,8 @@ project:
   github: https://github.com/impact-scholars/madrid-carvajal-2026-reward-shapes-geometry
   options:
     youtube: https://youtu.be/5_Fvx-1cg3c?t=2893
+    oaktree-sapling:
+      edition: isp-micropublication-2025
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/5_Fvx-1cg3c?t=2893
